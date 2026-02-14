@@ -1,0 +1,40 @@
+=== Optuna Hyperparameter Optimization Log (Stage-based) ===
+Started at: 2025-06-16 17:06:00
+Format: Trial [number] Stage [stage]: loss=[value], params={...}
+
+Trial 1 Stage 1: loss=1.8543861190478006, params={'polar_weight': 0.068, 'scale_weight': 1.637, 'SWLC_weight': 0.2, 'cls_weight': 2.234, 'SWLC_binary_weight': 1.185}
+Trial 0 Stage 1: loss=2.1472718397776287, params={'polar_weight': 0.071, 'scale_weight': 1.451, 'SWLC_weight': 0.596, 'cls_weight': 2.944, 'SWLC_binary_weight': 1.451}
+Trial 2 Stage 1: loss=1.6303852041562399, params={'polar_weight': 0.169, 'scale_weight': 1.168, 'SWLC_weight': 0.357, 'cls_weight': 2.161, 'SWLC_binary_weight': 1.126}
+Trial 3 Stage 1: loss=1.9137232025464377, params={'polar_weight': 0.283, 'scale_weight': 1.303, 'SWLC_weight': 0.139, 'cls_weight': 2.715, 'SWLC_binary_weight': 0.668}
+Trial 5 Stage 1: loss=0.683926984667778, params={'polar_weight': 0.125, 'scale_weight': 0.58, 'SWLC_weight': 0.355, 'cls_weight': 0.801, 'SWLC_binary_weight': 0.214}
+Trial 4 Stage 1: loss=2.1791584412256877, params={'polar_weight': 0.176, 'scale_weight': 2.93, 'SWLC_weight': 0.233, 'cls_weight': 1.554, 'SWLC_binary_weight': 1.439}
+Trial 7 Stage 1: loss=2.0162512342135113, params={'polar_weight': 0.036, 'scale_weight': 2.399, 'SWLC_weight': 0.35, 'cls_weight': 1.837, 'SWLC_binary_weight': 0.922}
+Trial 8 Stage 1: loss=2.8034191131591797, params={'polar_weight': 0.246, 'scale_weight': 2.815, 'SWLC_weight': 0.371, 'cls_weight': 2.959, 'SWLC_binary_weight': 0.648}
+Trial 9 Stage 1: loss=2.4259385387102763, params={'polar_weight': 0.078, 'scale_weight': 2.192, 'SWLC_weight': 0.341, 'cls_weight': 2.967, 'SWLC_binary_weight': 0.106}
+Trial 10 Stage 1: loss=2.6558529218037923, params={'polar_weight': 0.108, 'scale_weight': 2.589, 'SWLC_weight': 0.484, 'cls_weight': 2.861, 'SWLC_binary_weight': 1.093}
+Trial 11 Stage 1: loss=0.6936021069685618, params={'polar_weight': 0.126, 'scale_weight': 0.527, 'SWLC_weight': 0.76, 'cls_weight': 0.899, 'SWLC_binary_weight': 0.195}
+Trial 12 Stage 1: loss=0.8073222776254018, params={'polar_weight': 0.171, 'scale_weight': 0.594, 'SWLC_weight': 0.785, 'cls_weight': 1.06, 'SWLC_binary_weight': 0.103}
+Trial 13 Stage 1: loss=0.6584035972754161, params={'polar_weight': 0.136, 'scale_weight': 0.506, 'SWLC_weight': 0.745, 'cls_weight': 0.833, 'SWLC_binary_weight': 0.136}
+Trial 14 Stage 1: loss=0.681199562549591, params={'polar_weight': 0.118, 'scale_weight': 0.538, 'SWLC_weight': 0.77, 'cls_weight': 0.849, 'SWLC_binary_weight': 0.382}
+Trial 15 Stage 1: loss=0.8335142374038697, params={'polar_weight': 0.21, 'scale_weight': 0.933, 'SWLC_weight': 0.618, 'cls_weight': 0.806, 'SWLC_binary_weight': 0.384}
+Trial 16 Stage 2: loss=0.532399453719457, params={'polar_weight': 0.142, 'scale_weight': 0.416, 'SWLC_weight': 0.893, 'cls_weight': 0.665, 'SWLC_binary_weight': 0.137}
+Trial 17 Stage 2: loss=0.5782347222169241, params={'polar_weight': 0.139, 'scale_weight': 0.451, 'SWLC_weight': 0.862, 'cls_weight': 0.701, 'SWLC_binary_weight': 0.13}
+Trial 18 Stage 2: loss=0.44383518348137535, params={'polar_weight': 0.147, 'scale_weight': 0.375, 'SWLC_weight': 1.074, 'cls_weight': 0.543, 'SWLC_binary_weight': 0.129}
+Trial 19 Stage 2: loss=0.47255236556132635, params={'polar_weight': 0.152, 'scale_weight': 0.374, 'SWLC_weight': 1.024, 'cls_weight': 0.608, 'SWLC_binary_weight': 0.129}
+Trial 20 Stage 2: loss=0.37719908356666565, params={'polar_weight': 0.153, 'scale_weight': 0.341, 'SWLC_weight': 1.14, 'cls_weight': 0.463, 'SWLC_binary_weight': 0.116}
+Trial 21 Stage 2: loss=0.3734729617834091, params={'polar_weight': 0.153, 'scale_weight': 0.325, 'SWLC_weight': 1.181, 'cls_weight': 0.451, 'SWLC_binary_weight': 0.117}
+Trial 22 Stage 2: loss=0.3383114794890086, params={'polar_weight': 0.153, 'scale_weight': 0.318, 'SWLC_weight': 1.108, 'cls_weight': 0.375, 'SWLC_binary_weight': 0.12}
+Trial 23 Stage 2: loss=0.3537285109361013, params={'polar_weight': 0.153, 'scale_weight': 0.303, 'SWLC_weight': 1.229, 'cls_weight': 0.407, 'SWLC_binary_weight': 0.115}
+Trial 24 Stage 2: loss=0.27650329023599624, params={'polar_weight': 0.162, 'scale_weight': 0.289, 'SWLC_weight': 1.253, 'cls_weight': 0.295, 'SWLC_binary_weight': 0.113}
+Trial 25 Stage 2: loss=0.314348662396272, params={'polar_weight': 0.162, 'scale_weight': 0.28, 'SWLC_weight': 1.28, 'cls_weight': 0.358, 'SWLC_binary_weight': 0.113}
+Trial 26 Stage 2: loss=0.24990855356057484, params={'polar_weight': 0.181, 'scale_weight': 0.262, 'SWLC_weight': 1.369, 'cls_weight': 0.265, 'SWLC_binary_weight': 0.093}
+Trial 27 Stage 2: loss=0.2523668989539146, params={'polar_weight': 0.183, 'scale_weight': 0.252, 'SWLC_weight': 1.385, 'cls_weight': 0.268, 'SWLC_binary_weight': 0.091}
+Trial 28 Stage 2: loss=0.23771275679270426, params={'polar_weight': 0.191, 'scale_weight': 0.248, 'SWLC_weight': 1.463, 'cls_weight': 0.235, 'SWLC_binary_weight': 0.083}
+Trial 29 Stage 2: loss=0.2387349727253119, params={'polar_weight': 0.192, 'scale_weight': 0.247, 'SWLC_weight': 1.487, 'cls_weight': 0.25, 'SWLC_binary_weight': 0.085}
+Trial 30 Stage 2: loss=0.21803670326868693, params={'polar_weight': 0.194, 'scale_weight': 0.227, 'SWLC_weight': 1.542, 'cls_weight': 0.22, 'SWLC_binary_weight': 0.083}
+Trial 32 Stage 2: loss=0.21113972266515096, params={'polar_weight': 0.201, 'scale_weight': 0.22, 'SWLC_weight': 1.617, 'cls_weight': 0.212, 'SWLC_binary_weight': 0.08}
+Trial 31 Stage 2: loss=0.20990393658479053, params={'polar_weight': 0.2, 'scale_weight': 0.22, 'SWLC_weight': 1.656, 'cls_weight': 0.215, 'SWLC_binary_weight': 0.078}
+Trial 33 Stage 2: loss=0.20247150634725888, params={'polar_weight': 0.198, 'scale_weight': 0.214, 'SWLC_weight': 1.634, 'cls_weight': 0.203, 'SWLC_binary_weight': 0.076}
+Trial 34 Stage 2: loss=0.1995331714550654, params={'polar_weight': 0.208, 'scale_weight': 0.206, 'SWLC_weight': 1.719, 'cls_weight': 0.198, 'SWLC_binary_weight': 0.075}
+Trial 35 Stage 2: loss=0.19010620713233947, params={'polar_weight': 0.209, 'scale_weight': 0.204, 'SWLC_weight': 1.775, 'cls_weight': 0.193, 'SWLC_binary_weight': 0.073}
+Best trial: loss=0.19010620713233947, params={'polar_weight': 0.2093740111178577, 'scale_weight': 0.2042813556537938, 'SWLC_weight': 1.77464889241654, 'cls_weight': 0.1934740075626943, 'SWLC_binary_weight': 0.07285525581355316}
